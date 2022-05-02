@@ -1,1 +1,1 @@
-1.) Installing the pack
+Installing the Pack
