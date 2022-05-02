@@ -1,4 +1,4 @@
-# Welcome to the MKDeception-Texture-Pack-Kollection wiki!
+![](https://i2.lensdump.com/i/tRDHYK.md.png)
 
 ## I. Installing the Pack
 
