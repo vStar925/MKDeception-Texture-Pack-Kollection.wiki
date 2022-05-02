@@ -2,9 +2,9 @@
 
 ## I. Installing the Pack
 
-**[INSTALLING THE PACK ON PCSX2](https://github.com/vStar925/MKDeception-Texture-Pack-Kollection/wiki/PCSX2-Installation)**
+![](https://i2.lensdump.com/i/tRD9hM.png) **[INSTALLING THE PACK ON PCSX2](https://github.com/vStar925/MKDeception-Texture-Pack-Kollection/wiki/PCSX2-Installation)**
 
-**[INSTALLING THE PACK ON DOLPHIN](https://github.com/vStar925/MKDeception-Texture-Pack-Kollection/wiki/Dolphin-Installation)** (work in progress)
+![](https://i.lensdump.com/i/tRDBza.png) **[INSTALLING THE PACK ON DOLPHIN](https://github.com/vStar925/MKDeception-Texture-Pack-Kollection/wiki/Dolphin-Installation)** (work in progress)
 
 ## II. FAQ (at least questions I think would be frequently asked)
 
