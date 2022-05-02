@@ -1,6 +1,6 @@
 # Installing PCSX2
 
-1. Install the latest *nightly build* of [PCSX2.](https://pcsx2.net/downloads/). **Do NOT download the stable release** (currently 1.6.0 as this version does not support texture packs.) I do not know the difference between the the AVX2 and SSE4 versions, but I use AVX2 so for the sake of this guide, you should too.
+1. Install the latest *nightly build* of [PCSX2.](https://pcsx2.net/downloads/) **Do NOT download the stable release** (currently 1.6.0 as this version does not support texture packs.) I do not know the difference between the the AVX2 and SSE4 versions, but I use AVX2 so for the sake of this guide, you should too.
 
 2. Extract the archive anywhere. *To use both the emulator and this pack, you'll need a PS2 BIOS and a copy of Mortal Kombat: Deception.* **I will NOT tell you how to acquire these things, but Google will tell you all you need to know.** For more detailed instructions, read the [official PCSX2 setup guide.](https://wiki.pcsx2.net/Setting_up_Windows_version) Confirm both PCSX2 and Mortal Kombat: Deception work before continuing.
 
