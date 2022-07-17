@@ -1,3 +1,5 @@
+**If you found yourself on this page on/after July 17, 2022, you more than likely should be looking at this version of the guide as it is for the latest version of Dolphin. Otherwise, this page remains unedited from its original format**
+
 # Installing PCSX2
 
 1. Install the latest *nightly build* of [PCSX2.](https://pcsx2.net/downloads/) **Do NOT download the stable release** (currently 1.6.0 as this version does not support texture packs.) I do not know the difference between the the AVX2 and SSE4 versions, but I use AVX2 so for the sake of this guide, you should too.
