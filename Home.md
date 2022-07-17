@@ -2,7 +2,7 @@
 
 ## I. Installing the Pack
 
-![](https://i2.lensdump.com/i/tRD9hM.png) **[INSTALLING THE PACK ON PCSX2 1.6.xx](https://github.com/vStar925/MKDeception-Texture-Pack-Kollection/wiki/PCSX2-Installation)**
+![](https://i2.lensdump.com/i/tRD9hM.png) **[INSTALLING THE PACK ON PCSX2 1.7](https://github.com/vStar925/MKDeception-Texture-Pack-Kollection/wiki/PCSX2-Installation)**
 
 ![](https://i.lensdump.com/i/tRDBza.png) **[INSTALLING THE PACK ON DOLPHIN](https://github.com/vStar925/MKDeception-Texture-Pack-Kollection/wiki/Dolphin-Installation)**
 
